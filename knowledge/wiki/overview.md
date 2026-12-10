@@ -7,7 +7,7 @@ related:
   - plausibility-register
   - qed-qm-information
 created: 2026-06-01
-updated: 2026-06-15
+updated: 2026-12-10
 ---
 
 # Overview
@@ -17,6 +17,8 @@ This wiki connects **math to reality** by tracking **multiple independent approa
 **Program status (2026-06-15):** In-repo **flavor mechanism search closed**. Deliverable track: **manuscript + ledger sync**. Tangent seeds: [[tangent-research-seeds]].
 
 ## Start Here
+
+**Independent foundations notebook (2026-12-09):** [[fountainhead-hypothesis]] → [[universe-zero-constraint-search]]; [[absolute-shtukas]] remains watch-only. This exploratory track is independent of the closed flavor-mechanism search.
 
 1. [[research-strategy]] — program closure; deliverable = phenomenology paper
 2. [[phenomenology-methodology-export]] — exportable protocol (Seed F)

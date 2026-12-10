@@ -13,10 +13,12 @@ related:
   - it-from-bit
 status: open
 created: 2026-06-01
-updated: 2026-06-02n
+updated: 2026-12-10
 ---
 
 # Multi-Sided Bridge Framework
+
+**Separate foundations track (2026-12-09):** [[fountainhead-hypothesis]] explores representation independence across A/B/C, with [[universe-zero-constraint-search]] as its constraint-first test protocol and [[absolute-shtukas]] as a conditional arithmetic watch item. This does not reopen D or any refuted flavor bridge.
 
 Math and reality can be approached from **three independent directions**. This wiki tracks each approach, where they agree, where they contradict, and **where bridges are plausible vs. dead ends**.
 

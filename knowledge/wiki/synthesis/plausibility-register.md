@@ -8,11 +8,25 @@ related:
   - why-not-zeta-flavor-numerology
 status: open
 created: 2026-06-01
-updated: 2026-06-15
+updated: 2026-12-10
 strategy: research-strategy
 ---
 
 # Plausibility Register
+
+## Independent foundations notebook (2026-12-09)
+
+These verdicts do not supersede flavor-mechanism closure.
+
+| Bridge | Verdict | Falsifier / next gate |
+|--------|---------|-----------------------|
+| Absolute shtukas unify global arithmetic realizations | **watch** | Obtain precise definition and audit local comparisons and proof of a consequence — [[absolute-shtukas]] |
+| Arithmetic and quantum theories share a representation-independent object | **watch** (speculative) | Require explicit realization maps and independent nontrivial arithmetic/physical predictions; analogy alone fails — [[fountainhead-hypothesis]] |
+| Deterministic global constraints derive quantum correlations | **pursue** (bounded mathematical test only) | No signaling, Tsirelson bound over allowed operations, contextuality and unchanged composition; reject fitted weights — [[universe-zero-constraint-search]] |
+| Measurement-independent local hidden variables exceed the CHSH bound of 2 | **dead** | Bell–CHSH bound holds for any measurement-independent mixture of local strategies — [[universe-zero-constraint-search]] |
+| Finite uniform counting reaches the exact quantum CHSH maximum | **dead** under stated assumptions | Rational probabilities give rational CHSH values even with setting-dependent finite fibers — [[universe-zero-constraint-search]] |
+| Word growth dimension or noncommutation alone establishes physical space/time | **dead** as inference | Configuration geometry is not spacetime; need independent causal and metric structures |
+| Universal ontology / fountainhead | **philosophical** | Empirical assessment requires a physical realization with independent tests — [[fountainhead-hypothesis]] |
 
 > Full ledger: [[proven-vs-conjecture-ledger]]
 

@@ -1,7 +1,14 @@
-updated: 2026-06-12
+updated: 2026-12-10
 ---
 
 # Research Log
+
+## 2026-12-10 | ingest | Fountainhead / Universe Zero foundations
+
+- New pages: [[fountainhead-hypothesis]], [[absolute-shtukas]], [[universe-zero-constraint-search]].
+- Preserved speculative ontology, arithmetic-to-physics questions, adversarial corrections and deferred randomness research.
+- Recorded UZ-01–08 as a proposed test plan. Absolute shtukas remain watch-only pending audit of definitions and proofs.
+- Added foundations verdicts and evidence gates to [[plausibility-register]] and linked the track from [[index]], [[overview]], [[multi-sided-bridge-framework]] and [[conjecture-to-physics-avenues]].
 
 ## 2026-06-16 | implement | Diag 49 CP-weight Pareto smoke
 

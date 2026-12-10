@@ -1,5 +1,7 @@
 # Project Purpose
 
+**Independent foundations notebook (2026-12-09):** [[fountainhead-hypothesis]] and [[universe-zero-constraint-search]] extend the arithmetic/spectral/quantum bridge map as exploratory mathematics; [[absolute-shtukas]] is watch-only. The existing SM-flavor scope and refutation ledger remain unchanged.
+
 ## Goal
 
 Connect **mathematics to measurable reality** by approaching from multiple sides — arithmetic (primes, zeta, p-adics), spectral (Hilbert spaces, operators), and quantum/information (QED, QM, it-from-bit) — and document **where bridges hold**, **where they fail**, and **what is implausible**.

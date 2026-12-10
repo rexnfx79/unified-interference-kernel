@@ -11,10 +11,12 @@ related:
   - research-strategy
 status: active
 created: 2026-06-02
-updated: 2026-06-02n
+updated: 2026-12-10
 ---
 
 # Conjecture-to-Physics Avenues (Post-Phenomenology)
+
+**New parallel foundations track:** [[fountainhead-hypothesis]], [[universe-zero-constraint-search]], [[absolute-shtukas]]. Independent of flavor; no new spectral or physical claims. Existing trace-formula audits and verdicts remain intact.
 
 **Goal:** Connect **unproven but widely assumed** mathematical structure (RH, Hilbert–Polya, quantum chaos universality, trace formulas) to **independent empirical anchors** (computable primes, zero tables, QFT where hooked) — without reviving refuted flavor numerology. See [[adversarial-review-tier5-trace-formula]] before coding T5.2.
 

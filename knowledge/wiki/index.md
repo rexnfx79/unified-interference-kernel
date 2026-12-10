@@ -1,7 +1,10 @@
 # Wiki Index
 
+See the [[log]] for recent research and integration entries.
+
 ## Synthesis (Start Here)
 
+- [[fountainhead-hypothesis]] — Separate foundations track: representation-independent arithmetic and physics
 - [[research-strategy]] — User decisions: Path A+D, mechanism goal, SM-only, code-only
 - [[future-work]] — Post-tranche plan: publication (Tier 0), program closure
 - [[tangent-research-seeds]] — Post-closure findings, adversarial review, ranked tangent directions
@@ -18,6 +21,7 @@
 
 ## Concepts — Approach A (Arithmetic)
 
+- [[absolute-shtukas]] — Global arithmetic geometry; candidate definition and proof watch
 - [[prime-numbers-and-physics]] — Where primes can and cannot enter physics
 - [[p-adic-analysis]] — Ultrametric / adelic programs (deprioritized unless new hook)
 - [[riemann-zeta-function]] — Zeta and zeros
@@ -53,6 +57,7 @@
 
 ## Queries
 
+- [[universe-zero-constraint-search]] — No-go-theorem-driven mathematical search, benchmarks and stopping rules
 - [[why-not-zeta-flavor-numerology]] — Adversarial: kill criteria for zeta→flavor
 - [[adversarial-review-tier5-trace-formula]] — Tier 5 go/no-go; T5.2 redesign required
 - [[qm-to-information-what-is-measurable]] — Reverse direction from QED
