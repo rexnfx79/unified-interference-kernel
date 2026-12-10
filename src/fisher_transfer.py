@@ -51,8 +51,12 @@ def _quark_objective(Q, U, D, theta: np.ndarray) -> float:
     obs = compute_quark_observables(Yu, Yd)
     L_ckm = compute_ckm_loss(obs)
     L_mass = compute_mass_loss(obs)
-    L_md = 2.0 * (np.log(0.002 / obs["md"])) ** 2 if obs["md"] < 0.002 else 0.0
-    L_mu = 0.5 * (np.log(0.0005 / obs["mu"])) ** 2 if obs["mu"] < 0.0005 else 0.0
+    # Floor at a tiny positive number: a fit step that drives a mass to exactly 0 used to raise ZeroDivisionError.
+    # The penalty is unchanged for md, mu > 0 and keeps growing as they go to 0.
+    md = max(obs["md"], 1e-300)
+    mu = max(obs["mu"], 1e-300)
+    L_md = 2.0 * (np.log(0.002 / md)) ** 2 if md < 0.002 else 0.0
+    L_mu = 0.5 * (np.log(0.0005 / mu)) ** 2 if mu < 0.0005 else 0.0
     return float(L_mass + 5.0 * L_ckm + L_md + L_mu)
 
 
