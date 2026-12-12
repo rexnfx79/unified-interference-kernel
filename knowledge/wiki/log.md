@@ -1,7 +1,60 @@
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 
 # Research Log
+
+## 2026-12-12 | test | Hecke forgetting and the source of coherence
+
+- [[hecke-forgetting-and-coherence]] tests reversible flag erasure. The Hilbert-space lossless condition selects one line per endpoint, and inherited refinement counts make erasure compose exactly.
+- The same counts preserve a uniform diagonal distribution under a classical round trip. The flag condition leaves coherence between endpoint pairs unspecified.
+- The parent-return observable distinguishes the earlier cyclic sources from endpoint-dephased controls. Both source types have nonzero variance in all tested relations, ruling out the proposed sharp-value condition for them. Recorded in [[plausibility-register]].
+
+## 2026-12-12 | test | Local endpoint readout and source coherence
+
+- [[local-hecke-endpoint-readout]] measures each endpoint locally and uses the two announced records for relative Pauli corrections.
+- Cyclic \(3\to5\) reaches 2.140463 at the slope calibrated on equal depth 2. The best signs at \(45^\circ\) give 1.956630. The independent and dephased controls remain below the CHSH bound.
+- Recorded the \(0.9265035\) dephasing threshold for the calibrated cyclic \(3\to5\) test and the corresponding verdict in [[plausibility-register]].
+
+## 2026-12-10 | test | Complete Fourier measurement of Hecke endpoints
+
+- [[hecke-endpoint-measurement]] keeps all outcomes and compares fixed relative CHSH scores after phase and direction corrections at equal depths 1–8 and in the two held-out compositions.
+- Equal matching at depth 3 and scalar dilation \(2\to4\) give different corrected scores despite identical uniformly projected states.
+- The independent endpoint control with the same shape-pair probabilities gives the identical fully corrected ensemble. Updated [[plausibility-register]] with the limitation and the role of the joint direction measurement.
+
+## 2026-12-10 | test | Hecke selection in the adelic relative sector
+
+- [[hecke-relative-state-selection]] embeds the equal-endpoint Hecke state in the finite collective adelic sector and tests shape-only matching and one-sided shuffles with unchanged measurements.
+- Direct lattice counts match the independent tree prediction for scalar and cyclic two-step composition. Scalar dilation gives the same amplitude matrix as equal-endpoint matching at the intermediate depth.
+- Exhausted the depth-two permutation distribution via contingency tables and recorded the finite scope in [[plausibility-register]].
+
+## 2026-12-10 | test | Arithmetic Crystal phase and order controls
+
+- Adopted [[arithmetic-crystal-hypothesis]] as a focused foundations branch. AC-02 checks local Weyl commutators, the missing-place defect, and the collective invariant sector — [[adelic-phase-consistency]].
+- The same collective constraints admit coherent states with different CHSH scores for fixed relative observables. The full adelic translation constraint has no normalizable invariant vector in the tested representation.
+- AC-01 establishes density, pair correlations and diffraction for the valuation-parity family. Exact finite residue checks cover primes 2, 3, 5 and 7.
+- Updated [[plausibility-register]] with the scope of the mathematical correspondence and the state-selection failure.
+
+## 2026-12-10 | research | Three descriptions of a shtuka modification
+
+- [[shtuka-shapes]] now compares tree distance, Jordan flags, and tensor channels on the same four-step Hecke example. Exact enumeration checked the point counts in four prime fields.
+
+## 2026-12-10 | test | Fixed three-leg source and endpoint records
+
+- [[finite-hecke-composition-test]] derives all pair experiments by partial trace, proves a no-go bound for extending the earlier two-leg preparation, and compares four endpoint operations through depth 12.
+- The primitive Smith shape gives Mermin 4 at every depth. Pair CHSH requires conditioning on the announced third-leg result in that branch, and the primitive selection rate becomes very small at high depth.
+
+## 2026-12-10 | test | Finite Hecke composition
+
+- [[finite-hecke-composition-test]] verifies lattice composition and benchmarks conditional shared-endpoint states through depth 12.
+- Coherent projection can violate CHSH and Mermin. Retaining endpoints gives separable states. Adding and tracing out a party changes the preparation.
+- Updated [[plausibility-register]] with the failed common-preparation claim.
+
+## 2026-12-10 | research | Shtuka shapes and limits of reconstruction
+
+- Added [[shtuka-shapes]] and [[foundations-obstruction-map]], covering relative position, Newton slopes, Bell and Fine, quantum contextuality, Gödel, and the halting reductions in nonlocal games and spectral gaps.
+- [[shtuka-bell-descent-test]] identifies the same parity action on a rank-one shtuka’s possible isomorphisms and on a PR context graph. Full-support CHSH controls show where this comparison loses probabilistic information.
+- Constructed the Peres–Mermin operators from the four-point \(\mathrm{GL}_2\) modification and verified the six context products. The full-space translation–character model fails after even-degree field extension, while the original orbit still gives a realization.
+- Updated [[plausibility-register]] and the December archive status in [[absolute-shtukas]].
 
 ## 2026-12-10 | ingest | Fountainhead / Universe Zero foundations
 

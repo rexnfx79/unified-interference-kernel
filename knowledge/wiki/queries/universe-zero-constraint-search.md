@@ -2,7 +2,7 @@
 type: query
 title: Universe Zero — Constraint-First Search Protocol
 tags: [qm, information, spectral, primes, meta]
-related: [fountainhead-hypothesis, absolute-shtukas, multi-sided-bridge-framework, plausibility-register, quantum-information, hilbert-spaces-qm]
+related: [fountainhead-hypothesis, absolute-shtukas, multi-sided-bridge-framework, plausibility-register, quantum-information, hilbert-spaces-qm, shtuka-bell-descent-test, foundations-obstruction-map]
 status: open
 created: 2026-12-09
 updated: 2026-12-10
@@ -11,6 +11,10 @@ updated: 2026-12-10
 # Universe Zero: constraint-first mathematical laboratory
 
 **Question:** Can a minimal deterministic relational structure, without supplying physical spacetime or quantum amplitudes, derive quantum-compatible contextual correlations and operational locality from a common principle? This is a proposed protocol, not a completed experiment. Keep separate from closed SM flavor mechanism research.
+
+[[shtuka-bell-descent-test]] records worked finite PR, CHSH and Peres–Mermin controls relevant to UZ-01 and UZ-08. The planned reusable benchmark suite and multipartite composition checks remain open. [[foundations-obstruction-map]] covers the separate questions of provability and decidability.
+
+The [[finite-hecke-composition-test]] checks an arithmetic realization candidate against CHSH, multipartite Mermin witnesses, and the restriction of preparations across party counts.
 
 ## Assumption ledger
 
@@ -82,4 +86,4 @@ Known controls: chain, lattice, tree, Heisenberg group, Sierpiński gasket, comp
 
 ## Immediate continuation
 
-Implement UZ-01 in a separate foundations namespace (not flavor diagnostic numbering), using exact enumeration and tests. Add reproducible outputs to the wiki; update [[plausibility-register]] with failures and proof scope. No code was executed to validate the proposed search in preparing this note.
+Implement UZ-01 in a separate foundations namespace using exact enumeration and tests. Add reproducible outputs to the wiki and update [[plausibility-register]] with failures and proof scope.

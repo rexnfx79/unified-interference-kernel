@@ -2,7 +2,7 @@
 type: synthesis
 title: Fountainhead Hypothesis — Representation-Independent Foundations
 tags: [meta, primes, p-adic, spectral, qm, information]
-related: [multi-sided-bridge-framework, plausibility-register, conjecture-to-physics-avenues, absolute-shtukas, universe-zero-constraint-search, hilbert-polya-conjecture, it-from-bit]
+related: [multi-sided-bridge-framework, plausibility-register, conjecture-to-physics-avenues, absolute-shtukas, universe-zero-constraint-search, hilbert-polya-conjecture, it-from-bit, foundations-obstruction-map]
 status: philosophical
 created: 2026-12-09
 updated: 2026-12-10
@@ -37,7 +37,11 @@ Specify a category/structure C, candidate object M, realization maps R_i, compar
 
 Candidate target: an arithmetic realization independently reproduces a nontrivial theorem; a physical realization defines states, observables, composition and operational probabilities; a common invariant or explicit correspondence connects them. Require contextuality, Bell correlations, structural no-signaling and quantum bounds before attempting relativity. A shared spectrum or vocabulary is not enough.
 
+[[foundations-obstruction-map]] spells out this research order using precise no-go results. [[shtuka-bell-descent-test]] gives finite examples of what a comparison can preserve and what an operator realization adds.
+
 Falsifiers: absent explicit maps; target-dependent definitions; fitting known data rather than predicting; failure on independent contexts/composition; re-expressing assumed quantum mechanics and claiming to derive it. The philosophical thesis itself is not an empirical model until operational content is specified.
+
+The [[arithmetic-crystal-hypothesis]] narrows the immediate question to specified arithmetic-to-operator realizations. [[adelic-phase-consistency]] tests phase balance and state selection separately.
 
 ## Deferred threads
 

@@ -1,0 +1,53 @@
+---
+type: synthesis
+title: Shtuka Shapes, Bell Correlations, and the Limits of Proof
+tags: [p-adic, primes, qm, information, spectral, meta]
+related: [fountainhead-hypothesis, shtuka-shapes, absolute-shtukas, shtuka-bell-descent-test, universe-zero-constraint-search, plausibility-register, multi-sided-bridge-framework]
+status: open
+created: 2026-12-10
+updated: 2026-12-10
+---
+
+# Shtuka Shapes, Bell Correlations, and the Limits of Proof
+
+The research question is which structure survives a change of realization. An arithmetic example uses Frobenius to compare local choices, a Bell scenario compares distributions across measurement contexts, and a formal theory asks whether proofs or algorithms can settle an entire class of statements. Each has a precise obstruction. A connection earns its place when an explicit map preserves the obstruction and states what information the map discards.
+
+Two such maps give the outline. [[shtuka-bell-descent-test]] identifies an exact parity obstruction in a finite shtuka and a Bell context graph. The halting reduction in \(\mathrm{MIP}^*=\mathrm{RE}\) connects computability and the quantum value of nonlocal games. The first preserves a finite monodromy class, while the second preserves a decision problem with a numerical gap. [Ji, Natarajan, Vidick, Wright and Yuen, §1.2](https://arxiv.org/abs/2001.04383)
+
+## Established limits and the questions they leave
+
+| Result | Assumptions and obstruction | Question for a candidate theory |
+|---|---|---|
+| **Bell–CHSH and Fine** | With measurement-independent hidden variables and locality expressed as factorization, \(\lvert S\rvert\le 2\). In the two-setting binary-outcome case with consistent marginals, all CHSH inequalities are equivalent to the existence of a joint distribution for the four prospective outcomes. | Which model assumption changes, and what common rule recovers the observed marginals and correlations? |
+| **Kochen–Specker contextuality and Peres–Mermin** | Context-independent scalar values which respect compatible product rules fail in the two-qubit parity proof. Operators can satisfy each context’s rules with the same observable used in different contexts. | Can a proposed structure generate these operator relations and shared observables without stipulating the target products? |
+| **Tsirelson and Popescu–Rohrlich** | Quantum CHSH correlations obey \(\lvert S\rvert\le 2\sqrt2\). No-signaling probability tables can have \(S=4\). | What assumptions about states, positivity, and composition select quantum correlations and account for the quantitative bound? |
+| **Gödel–Rosser and Gödel's second theorem** | A consistent effectively axiomatized theory with enough arithmetic, for example an extension of Peano arithmetic, leaves some sentence and its negation unprovable. With the standard arithmetization of proof, such a consistent theory cannot prove its own consistency statement. | Which formal theory, proof predicate, and encoded proposition are being discussed? What is provable relative to those choices? |
+| **Turing and Hilbert's tenth problem** | There is no total algorithm deciding arbitrary machine halting. By the Matiyasevich–Davis–Putnam–Robinson theorem there is also no total algorithm deciding whether an arbitrary integer polynomial has an integer zero. | Which family is presented effectively, and can a proposed decision rule be restricted to it? A restricted Diophantine bound can coexist with undecidability over all integer polynomials. |
+
+Bell’s bound is a mathematical result about a class of models. Experiments also test that class, including Hensen et al.’s spatially separated spin experiment designed to close the locality and detection loopholes. Deterministic accounts of Bell violations must give up at least one assumption behind the factorization and setting-independence argument. The mathematical and empirical claims have separate evidence. [Bell](https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195) · [CHSH](https://doi.org/10.1103/PhysRevLett.23.880) · [Fine](https://doi.org/10.1103/PhysRevLett.48.291) · [Hensen et al.](https://doi.org/10.1038/nature15759)
+
+The Peres–Mermin control and the CHSH noise test are worked out in [[shtuka-bell-descent-test]]. Sheaf-theoretic contextuality makes the local-to-global problem explicit by taking marginals on overlapping contexts and asking for a global distribution. The support can admit every assignment while the actual marginals violate a Bell inequality. Cohomological tests of support also have known limitations as general contextuality invariants. [Mermin](https://doi.org/10.1103/PhysRevLett.65.3373) · [Tsirelson](https://doi.org/10.1007/BF00417500) · [Popescu–Rohrlich](https://doi.org/10.1007/BF02058098) · [Abramsky–Brandenburger, §§2–3](https://arxiv.org/abs/1102.0264) · [Carù](https://arxiv.org/abs/1701.00656)
+
+Gödel's theorems concern derivations within a fixed theory. Turing's and the Diophantine result concern uniform algorithms on an effectively described class of inputs. Using either in a physical setting requires a map from a specified formal problem to a physical model or observable. [Gödel](https://doi.org/10.1007/BF01700692) · [Raatikainen, §§2–4](https://plato.stanford.edu/entries/goedel-incompleteness/) · [Turing](https://doi.org/10.1112/plms/s2-42.1.230)
+
+## Where logic already reaches quantum theory
+
+**Nonlocal games.** The \(\mathrm{MIP}^*=\mathrm{RE}\) construction maps a Turing machine \(M\) to a finite two-player game \(G_M\). Its quantum value, a supremum over finite-dimensional tensor-product strategies of unrestricted dimension, is \(1\) if \(M\) halts and at most \(1/2\) otherwise. The numerical gap makes this an effective reduction. The resource that escapes a uniform computable bound is the strategy dimension needed to distinguish the two cases over this family. Fixed dimension gives a finite semialgebraic decision problem with rational game data. [Ji et al., §§1.2–1.4, current arXiv version](https://arxiv.org/abs/2001.04383)
+
+**A precise Gödel application.** Given an effectively axiomatized theory \(T\), take \(M_T\) to enumerate its proofs and halt on a contradiction. The reduction gives a game with quantum value at most \(1/2\) exactly when \(T\) is consistent. To infer that \(T\) itself cannot prove this bound, one must also formalize in \(T\) the implication from the appropriately encoded game bound to the standard \(\operatorname{Con}(T)\). This specifies what a proof-theoretic bridge needs and which step depends on the strength of \(T\). A finite game description leaves the value as an optimization over dimensions, so individual experimental runs supply samples from particular strategies. [Gödel's second theorem, Raatikainen §3](https://plato.stanford.edu/entries/goedel-incompleteness/#SecIncThe) · [Ji et al., halting reduction](https://arxiv.org/abs/2001.04383)
+
+**Spectral gap.** Cubitt, Pérez-García and Wolf give a second reduction, from machine halting to spectral gap behavior in a family of translationally invariant, nearest-neighbor spin Hamiltonians in two dimensions. The decision concerns the thermodynamic limit. A finite lattice with exact algebraic interactions still gives a finite matrix problem. An arithmetic spectral construction that claims to decide the gap needs a proof for its specified family. A uniform algorithm cannot cover the whole reduction. [Cubitt, Pérez-García and Wolf, full proof](https://doi.org/10.1017/fmp.2021.15)
+
+## Research order
+
+| Stage | Concrete result to seek | Failure or stopping criterion |
+|---|---|---|
+| **1. Identify the arithmetic invariant** | Compute relative position, Frobenius type and descent separately. The rank-one twist already gives an exact base-change test, while \(\mathrm{GL}_2\) gives examples of the same relative position with different slopes. See [[shtuka-shapes]] and [[shtuka-bell-descent-test]]. | Leg labels alone fail to recover the other invariants. Specify the category, base and maps before comparing a new example. |
+| **2. Preserve the obstruction across contexts** | Extend the finite monodromy comparison to a family of context diagrams, with the same map on relabelings and pullbacks. Check it on split and non-split cases. | The full-support CHSH examples defeat support-only claims about probabilities. Scope a parity result to the chosen class of diagrams. |
+| **3. Supply an observable realization** | The four-point \(\mathrm{GL}_2\) modification already realizes Peres–Mermin through translations and characters. Extend the construction to a family with explicit maps on observables and states under composition or base change. Test CHSH and held-out GHZ with the same rules. | Commutative operator models fail. Even-degree base change also breaks the translation and sign construction on the full rational-point space. Reject weights or relations tuned to individual contexts. If Hilbert-space positivity or measurement axioms are assumed, count the result as a realization. |
+| **4. Test effective limits as the family grows** | Specify what varies and what is bounded. Seek an effective reduction with separately checkable yes and no cases if the claim is about uniform undecidability. Use nonlocal games and the spectral gap family as precedents. | Finite parity enumerations and isolated hard examples give no undecidability result. A proof-theoretic claim requires an explicitly named theory and formalized implication. |
+| **5. Revisit the absolute proposal** | Apply the definition and comparison gates in [[absolute-shtukas]]. Ask the proposed theory to reproduce at least one independently checked arithmetic invariant before seeking a physical realization. | Keep the December claim at watch status pending a definition, comparisons, and proof audit. The finite-field results can be developed while that evidence is pending. |
+
+The [[finite-hecke-composition-test]] implements stage 3 with exact path counts. Its heralded preparation passes some multipartite tests and fails to restrict consistently when a party is added and then traced out.
+
+The immediate open problem is whether the finite operator construction in stage 3 respects how modifications compose. A common rule for observables, states, and contexts must predict an independent example after the choice of construction has been fixed. Matching quantum correlations under those rules would still leave the question of whether they describe any new physical observable. A claim that the common structure is reality itself remains philosophical. Record bridge verdicts in [[plausibility-register]] and benchmarks in [[universe-zero-constraint-search]].

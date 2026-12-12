@@ -7,7 +7,7 @@ related:
   - plausibility-register
   - qed-qm-information
 created: 2026-06-01
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 
 # Overview
@@ -18,7 +18,15 @@ This wiki connects **math to reality** by tracking **multiple independent approa
 
 ## Start Here
 
-**Independent foundations notebook (2026-12-09):** [[fountainhead-hypothesis]] → [[universe-zero-constraint-search]]; [[absolute-shtukas]] remains watch-only. This exploratory track is independent of the closed flavor-mechanism search.
+**Independent foundations notebook:** [[foundations-obstruction-map]] uses Bell, Gödel, and related limits to set the research order. Start with [[shtuka-shapes]] and the finite calculations in [[shtuka-bell-descent-test]]. [[universe-zero-constraint-search]] holds the broader benchmark plan, and [[absolute-shtukas]] remains watch-only.
+
+**Arithmetic Crystal:** [[arithmetic-crystal-hypothesis]] narrows the foundation question to arithmetic correspondences with specified observables. [[adelic-phase-consistency]] tests the constraints, [[hecke-relative-state-selection]] tests state selection, and [[hecke-endpoint-measurement]] compares all measurement outcomes.
+
+[[local-hecke-endpoint-readout]] separates the endpoint measurements and tests how much of the cyclic CHSH signal survives with a calibrated angle and partial coherence.
+
+[[hecke-forgetting-and-coherence]] tests whether arithmetic composition can select that coherence. The lossless flag condition leaves phases between endpoint pairs free.
+
+The [[finite-hecke-composition-test]] records the first composition results and the failed restriction test across party counts.
 
 1. [[research-strategy]] — program closure; deliverable = phenomenology paper
 2. [[phenomenology-methodology-export]] — exportable protocol (Seed F)

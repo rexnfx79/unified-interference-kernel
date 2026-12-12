@@ -5,6 +5,8 @@ See the [[log]] for recent research and integration entries.
 ## Synthesis (Start Here)
 
 - [[fountainhead-hypothesis]] — Separate foundations track: representation-independent arithmetic and physics
+- [[arithmetic-crystal-hypothesis]] — Valuation-parity order and adelic phase balance
+- [[foundations-obstruction-map]] — Research outline from shtuka shape, Bell contextuality, and limits of proof
 - [[research-strategy]] — User decisions: Path A+D, mechanism goal, SM-only, code-only
 - [[future-work]] — Post-tranche plan: publication (Tier 0), program closure
 - [[tangent-research-seeds]] — Post-closure findings, adversarial review, ranked tangent directions
@@ -22,6 +24,7 @@ See the [[log]] for recent research and integration entries.
 ## Concepts — Approach A (Arithmetic)
 
 - [[absolute-shtukas]] — Global arithmetic geometry; candidate definition and proof watch
+- [[shtuka-shapes]] — Relative position, Newton slopes, moduli, and what each invariant forgets
 - [[prime-numbers-and-physics]] — Where primes can and cannot enter physics
 - [[p-adic-analysis]] — Ultrametric / adelic programs (deprioritized unless new hook)
 - [[riemann-zeta-function]] — Zeta and zeros
@@ -58,6 +61,13 @@ See the [[log]] for recent research and integration entries.
 ## Queries
 
 - [[universe-zero-constraint-search]] — No-go-theorem-driven mathematical search, benchmarks and stopping rules
+- [[adelic-phase-consistency]] — Exact global phase cancellation, invariant sectors, and Bell controls
+- [[hecke-relative-state-selection]] — Endpoint matching and two-step predictions in the finite adelic sector
+- [[hecke-endpoint-measurement]] — Complete Fourier measurement, feed-forward, and independent endpoint control
+- [[local-hecke-endpoint-readout]] — Separate endpoint measurements, calibrated CHSH settings, and coherence threshold
+- [[hecke-forgetting-and-coherence]] — Weighted flag forgetting, local coherence, and the endpoint return witness
+- [[finite-hecke-composition-test]] — Exact lattice-path and multipartite tests of a fixed composition rule
+- [[shtuka-bell-descent-test]] — Worked Frobenius twist, Bell parity, and four-point Hecke operator tests
 - [[why-not-zeta-flavor-numerology]] — Adversarial: kill criteria for zeta→flavor
 - [[adversarial-review-tier5-trace-formula]] — Tier 5 go/no-go; T5.2 redesign required
 - [[qm-to-information-what-is-measurable]] — Reverse direction from QED
